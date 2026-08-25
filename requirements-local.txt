@@ -1,0 +1,6 @@
+# Локальный запуск: база — SQLite, драйвер Postgres не нужен
+fastapi>=0.115,<1
+pydantic>=2.9,<3
+SQLAlchemy>=2.0.36,<3
+uvicorn>=0.30
+qrcode>=8.0,<9
